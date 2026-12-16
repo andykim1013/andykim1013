@@ -29,24 +29,9 @@
 
 ## 사용 기술
 
-<h3>🎀 PINKSIGNAL</h3>
-
-<p>
-<img src="./assets/badges/python.svg" height="22" alt="Python">
-<img src="./assets/badges/pytorch.svg" height="22" alt="PyTorch">
-<img src="./assets/badges/dinov2.svg" height="22" alt="DINOv2">
-<img src="./assets/badges/fastapi.svg" height="22" alt="FastAPI">
-<img src="./assets/badges/opencv.svg" height="22" alt="OpenCV">
-<img src="./assets/badges/scikit-learn.svg" height="22" alt="scikit-learn">
-<img src="./assets/badges/pandas.svg" height="22" alt="pandas">
-<img src="./assets/badges/numpy.svg" height="22" alt="NumPy">
-<img src="./assets/badges/tensorboard.svg" height="22" alt="TensorBoard">
-<img src="./assets/badges/html.svg" height="22" alt="HTML">
-</p>
-
-<h3>💊 MediCode</h3>
-
-<p>
+<table>
+<tr><th width="190" align="left">프로젝트</th><th width="648" align="left">기술</th></tr>
+<tr><td><b>MediCode</b></td><td>
 <img src="./assets/badges/java.svg" height="22" alt="Java">
 <img src="./assets/badges/spring-boot.svg" height="22" alt="Spring Boot">
 <img src="./assets/badges/spring-security.svg" height="22" alt="Spring Security">
@@ -59,11 +44,8 @@
 <img src="./assets/badges/gradle.svg" height="22" alt="Gradle">
 <img src="./assets/badges/junit-5.svg" height="22" alt="JUnit 5">
 <img src="./assets/badges/docker.svg" height="22" alt="Docker">
-</p>
-
-<h3>📈 K-FinCheck</h3>
-
-<p>
+</td></tr>
+<tr><td><b>K-FinCheck</b></td><td>
 <img src="./assets/badges/java.svg" height="22" alt="Java">
 <img src="./assets/badges/python.svg" height="22" alt="Python">
 <img src="./assets/badges/javascript.svg" height="22" alt="JavaScript">
@@ -79,11 +61,28 @@
 <img src="./assets/badges/junit-5.svg" height="22" alt="JUnit 5">
 <img src="./assets/badges/pytest.svg" height="22" alt="pytest">
 <img src="./assets/badges/docker.svg" height="22" alt="Docker">
-</p>
-
-<h3>🩻 X-ray Sinusitis CAD</h3>
-
-<p>
+</td></tr>
+<tr><td><b>PINKSIGNAL</b></td><td>
+<img src="./assets/badges/python.svg" height="22" alt="Python">
+<img src="./assets/badges/pytorch.svg" height="22" alt="PyTorch">
+<img src="./assets/badges/dinov2.svg" height="22" alt="DINOv2">
+<img src="./assets/badges/fastapi.svg" height="22" alt="FastAPI">
+<img src="./assets/badges/opencv.svg" height="22" alt="OpenCV">
+<img src="./assets/badges/scikit-learn.svg" height="22" alt="scikit-learn">
+<img src="./assets/badges/pandas.svg" height="22" alt="pandas">
+<img src="./assets/badges/numpy.svg" height="22" alt="NumPy">
+<img src="./assets/badges/tensorboard.svg" height="22" alt="TensorBoard">
+<img src="./assets/badges/html.svg" height="22" alt="HTML">
+</td></tr>
+<tr><td><b>3D Human Synthesis</b></td><td>
+<img src="./assets/badges/python.svg" height="22" alt="Python">
+<img src="./assets/badges/pytorch.svg" height="22" alt="PyTorch">
+<img src="./assets/badges/deca.svg" height="22" alt="DECA">
+<img src="./assets/badges/pixie.svg" height="22" alt="PIXIE">
+<img src="./assets/badges/smpl-x.svg" height="22" alt="SMPL-X">
+<img src="./assets/badges/jupyter.svg" height="22" alt="Jupyter">
+</td></tr>
+<tr><td><b>X-ray Sinusitis CAD</b></td><td>
 <img src="./assets/badges/python.svg" height="22" alt="Python">
 <img src="./assets/badges/tensorflow.svg" height="22" alt="TensorFlow">
 <img src="./assets/badges/flask.svg" height="22" alt="Flask">
@@ -93,32 +92,15 @@
 <img src="./assets/badges/numpy.svg" height="22" alt="NumPy">
 <img src="./assets/badges/jupyter.svg" height="22" alt="Jupyter">
 <img src="./assets/badges/html.svg" height="22" alt="HTML">
-</p>
-
-<h3>🧍 3D Human Synthesis</h3>
-
-<p>
-<img src="./assets/badges/python.svg" height="22" alt="Python">
-<img src="./assets/badges/pytorch.svg" height="22" alt="PyTorch">
-<img src="./assets/badges/deca.svg" height="22" alt="DECA">
-<img src="./assets/badges/pixie.svg" height="22" alt="PIXIE">
-<img src="./assets/badges/smpl-x.svg" height="22" alt="SMPL-X">
-<img src="./assets/badges/jupyter.svg" height="22" alt="Jupyter">
-</p>
-
-<h3>⏰ Pill Care</h3>
-
-<p>
+</td></tr>
+<tr><td><b>Pill Care</b></td><td>
 <img src="./assets/badges/java.svg" height="22" alt="Java">
 <img src="./assets/badges/android.svg" height="22" alt="Android">
 <img src="./assets/badges/firebase.svg" height="22" alt="Firebase">
 <img src="./assets/badges/apache-poi.svg" height="22" alt="Apache POI">
 <img src="./assets/badges/gradle.svg" height="22" alt="Gradle">
-</p>
-
-<h3>💧 Smart IV Monitoring</h3>
-
-<p>
+</td></tr>
+<tr><td><b>Smart IV Monitoring</b></td><td>
 <img src="./assets/badges/cpp.svg" height="22" alt="C++">
 <img src="./assets/badges/esp32.svg" height="22" alt="ESP32">
 <img src="./assets/badges/arduino.svg" height="22" alt="Arduino">
@@ -127,15 +109,13 @@
 <img src="./assets/badges/android.svg" height="22" alt="Android">
 <img src="./assets/badges/csharp.svg" height="22" alt="C#">
 <img src="./assets/badges/wpf.svg" height="22" alt="WPF">
-</p>
-
-<h3>🏥 MedQueue</h3>
-
-<p>
+</td></tr>
+<tr><td><b>MedQueue</b></td><td>
 <img src="./assets/badges/csharp.svg" height="22" alt="C#">
 <img src="./assets/badges/xamarinforms.svg" height="22" alt="Xamarin.Forms">
 <img src="./assets/badges/firebase.svg" height="22" alt="Firebase">
-</p>
+</td></tr>
+</table>
 
 ## 학력 · 교육 · 자격
 
