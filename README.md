@@ -5,17 +5,17 @@
 
 ## 프로젝트
 
-<p>
-<a href="https://github.com/andykim1013/medicode-team"><img src="./assets/projects/medicode.svg" width="270" alt="MediCode: 병원 약품 코드와 심평원 표준코드를 비교해 점검·승인·기록하는 웹 시스템. 팀 결과: 약품 97.6% 자동 연결. PM · 4명"></a>
-<a href="https://github.com/andykim1013/k-fincheck-team"><img src="./assets/projects/kfincheck.svg" width="270" alt="K-FinCheck: 시세·공시·실적을 한 화면에서 보고 근거로 답하는 AI에게 묻는 서비스. AI 평가 15문항 정답 7 → 13개. PM · AI 서버 · 4명"></a>
-<a href="https://github.com/andykim1013/pinksignal-breast-cancer-multimodal"><img src="./assets/projects/pinksignal.svg" width="270" alt="PINKSIGNAL: 맘모그래피와 초음파를 함께 분석해 유방 병변을 분류하는 AI 연구. 데이터 누수 제거 후 정확도 92.98%. 모델 개발 · 6명"></a>
-<a href="https://github.com/andykim1013/3D-Human-Synthesis"><img src="./assets/projects/human3d.svg" width="270" alt="3D Human Synthesis: 얼굴과 전신 복원 결과를 합쳐 3D 인체를 만드는 방법 비교 연구. 학회 우수 포스터상. 학부연구생 · 제1저자"></a>
-<a href="https://github.com/andykim1013/xray-sinusitis-cad-system"><img src="./assets/projects/xray.svg" width="270" alt="X-ray Sinusitis CAD: 부비동 X-ray를 분류하고 판단 위치를 보여주는 진단 보조 웹. 확률과 주의 영역을 한 화면에. CM · 웹 화면 · 4명"></a>
-<a href="https://github.com/andykim1013/pill-care"><img src="./assets/projects/pillcare.svg" width="270" alt="Pill Care: 처방 엑셀로 복약 알람을 만들고 위험한 약 조합을 알려주는 앱. 산출물 19종 검수. CM · 앱 개발 · 7명"></a>
-<a href="https://github.com/andykim1013/smart-iv-monitoring-esp32-firebase"><img src="./assets/projects/smartiv.svg" width="270" alt="Smart IV Monitoring: 수액 무게를 센서로 재서 끝나는 시각을 알려주는 IoT 시스템. 센서부터 앱까지 실물 완성. PM · 앱 · 4명"></a>
-<a href="https://github.com/andykim1013/medqueue-xamarin"><img src="./assets/projects/medqueue.svg" width="270" alt="MedQueue: 외래 환자가 진료 순서와 예상 대기 시간을 확인하는 병원 앱. 캡스톤 디자인 대회 우수상. CM · 앱 개발 · 5명"></a>
-<a href="https://github.com/andykim1013?tab=repositories"><img src="./assets/projects/all.svg" width="270" alt="모든 저장소 보기"></a>
-</p>
+<table>
+<tr><th width="170" align="left">기간</th><th width="190" align="left">프로젝트</th><th width="478" align="left">내용</th></tr>
+<tr><td nowrap>2026.11 - 2026.12</td><td nowrap><a href="https://github.com/andykim1013/medicode-team"><b>MediCode</b></a></td><td nowrap>병원 약품 코드를 심평원 표준코드와 비교하는 점검 시스템</td></tr>
+<tr><td nowrap>2026.10 - 2026.11</td><td nowrap><a href="https://github.com/andykim1013/k-fincheck-team"><b>K-FinCheck</b></a></td><td nowrap>시세·공시·실적을 근거로 AI가 답하는 주식 정보 서비스</td></tr>
+<tr><td nowrap>2026.03 - 2026.06</td><td nowrap><a href="https://github.com/andykim1013/pinksignal-breast-cancer-multimodal"><b>PINKSIGNAL</b></a></td><td nowrap>맘모그래피와 초음파를 함께 분석하는 유방 병변 분류 AI</td></tr>
+<tr><td nowrap>2025.11 - 2026.01</td><td nowrap><a href="https://github.com/andykim1013/3D-Human-Synthesis"><b>3D Human Synthesis</b></a></td><td nowrap>얼굴과 전신 복원 결과를 합치는 3D 인체 생성 연구</td></tr>
+<tr><td nowrap>2025.09 - 2025.12</td><td nowrap><a href="https://github.com/andykim1013/xray-sinusitis-cad-system"><b>X-ray Sinusitis CAD</b></a></td><td nowrap>부비동 X-ray 분류와 판단 위치를 보여주는 진단 보조 웹</td></tr>
+<tr><td nowrap>2025.03 - 2025.06</td><td nowrap><a href="https://github.com/andykim1013/pill-care"><b>Pill Care</b></a></td><td nowrap>복약 알람과 위험한 약 조합을 알려주는 Android 앱</td></tr>
+<tr><td nowrap>2024.10 - 2024.12</td><td nowrap><a href="https://github.com/andykim1013/smart-iv-monitoring-esp32-firebase"><b>Smart IV Monitoring</b></a></td><td nowrap>수액이 끝나는 시각을 알려주는 IoT 모니터링 시스템</td></tr>
+<tr><td nowrap>2024.03 - 2024.06</td><td nowrap><a href="https://github.com/andykim1013/medqueue-xamarin"><b>MedQueue</b></a></td><td nowrap>진료 순서와 예상 대기 시간을 알려주는 병원 대기열 앱</td></tr>
+</table>
 
 ## 수상
 
@@ -89,8 +89,8 @@
 
 <table>
 <tr><th width="70" align="left">구분</th><th width="400" align="left">내용</th><th width="190" align="left">기관</th><th width="178" align="left">시기</th></tr>
-<tr><td nowrap><b>학력</b></td><td nowrap>의료IT공학과 (졸업 예정)</td><td nowrap>건양대학교</td><td nowrap>2021.03 ~ 2027.02</td></tr>
-<tr><td nowrap><b>교육</b></td><td nowrap>AI와 자바(Spring) 풀스택 과정 · 952시간 (수료 예정)</td><td nowrap>한경닷컴 IT교육센터</td><td nowrap>2026.06 ~ 2026.12</td></tr>
+<tr><td nowrap><b>학력</b></td><td nowrap>의료IT공학과 (졸업 예정)</td><td nowrap>건양대학교</td><td nowrap>2021.03 - 2027.02</td></tr>
+<tr><td nowrap><b>교육</b></td><td nowrap>AI와 자바(Spring) 풀스택 과정 · 952시간 (수료 예정)</td><td nowrap>한경닷컴 IT교육센터</td><td nowrap>2026.06 - 2026.12</td></tr>
 <tr><td nowrap><b>교육</b></td><td nowrap>Agentic AI 트렌드와 AI 개발 도구 실습 · 32시간</td><td nowrap>건양대학교</td><td nowrap>2026.04</td></tr>
 <tr><td nowrap><b>교육</b></td><td nowrap>GitHub 활용 사물인터넷 프로그래밍 캠프 · 14시간</td><td nowrap>건양대학교</td><td nowrap>2025.11</td></tr>
 <tr><td nowrap><b>교육</b></td><td nowrap>병원임상데이터 활용 AI 기초 교육 · 40시간</td><td nowrap>건양대학교</td><td nowrap>2025.07</td></tr>
