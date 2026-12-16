@@ -32,109 +32,109 @@
 <h3>🎀 PINKSIGNAL</h3>
 
 <p>
-<img src="./assets/tech/python.svg" height="22" alt="Python">
-<img src="./assets/tech/pytorch.svg" height="22" alt="PyTorch">
-<img src="./assets/tech/dinov2.svg" height="22" alt="DINOv2">
-<img src="./assets/tech/fastapi.svg" height="22" alt="FastAPI">
-<img src="./assets/tech/opencv.svg" height="22" alt="OpenCV">
-<img src="./assets/tech/scikit-learn.svg" height="22" alt="scikit-learn">
-<img src="./assets/tech/pandas.svg" height="22" alt="pandas">
-<img src="./assets/tech/numpy.svg" height="22" alt="NumPy">
-<img src="./assets/tech/tensorboard.svg" height="22" alt="TensorBoard">
-<img src="./assets/tech/html.svg" height="22" alt="HTML">
+<img src="./assets/badges/python.svg" height="22" alt="Python">
+<img src="./assets/badges/pytorch.svg" height="22" alt="PyTorch">
+<img src="./assets/badges/dinov2.svg" height="22" alt="DINOv2">
+<img src="./assets/badges/fastapi.svg" height="22" alt="FastAPI">
+<img src="./assets/badges/opencv.svg" height="22" alt="OpenCV">
+<img src="./assets/badges/scikit-learn.svg" height="22" alt="scikit-learn">
+<img src="./assets/badges/pandas.svg" height="22" alt="pandas">
+<img src="./assets/badges/numpy.svg" height="22" alt="NumPy">
+<img src="./assets/badges/tensorboard.svg" height="22" alt="TensorBoard">
+<img src="./assets/badges/html.svg" height="22" alt="HTML">
 </p>
 
 <h3>💊 MediCode</h3>
 
 <p>
-<img src="./assets/tech/java.svg" height="22" alt="Java">
-<img src="./assets/tech/spring-boot.svg" height="22" alt="Spring Boot">
-<img src="./assets/tech/spring-security.svg" height="22" alt="Spring Security">
-<img src="./assets/tech/spring-batch.svg" height="22" alt="Spring Batch">
-<img src="./assets/tech/mybatis.svg" height="22" alt="MyBatis">
-<img src="./assets/tech/mariadb.svg" height="22" alt="MariaDB">
-<img src="./assets/tech/flyway.svg" height="22" alt="Flyway">
-<img src="./assets/tech/thymeleaf.svg" height="22" alt="Thymeleaf">
-<img src="./assets/tech/javascript.svg" height="22" alt="JavaScript">
-<img src="./assets/tech/gradle.svg" height="22" alt="Gradle">
-<img src="./assets/tech/junit-5.svg" height="22" alt="JUnit 5">
-<img src="./assets/tech/docker.svg" height="22" alt="Docker">
+<img src="./assets/badges/java.svg" height="22" alt="Java">
+<img src="./assets/badges/spring-boot.svg" height="22" alt="Spring Boot">
+<img src="./assets/badges/spring-security.svg" height="22" alt="Spring Security">
+<img src="./assets/badges/spring-batch.svg" height="22" alt="Spring Batch">
+<img src="./assets/badges/mybatis.svg" height="22" alt="MyBatis">
+<img src="./assets/badges/mariadb.svg" height="22" alt="MariaDB">
+<img src="./assets/badges/flyway.svg" height="22" alt="Flyway">
+<img src="./assets/badges/thymeleaf.svg" height="22" alt="Thymeleaf">
+<img src="./assets/badges/javascript.svg" height="22" alt="JavaScript">
+<img src="./assets/badges/gradle.svg" height="22" alt="Gradle">
+<img src="./assets/badges/junit-5.svg" height="22" alt="JUnit 5">
+<img src="./assets/badges/docker.svg" height="22" alt="Docker">
 </p>
 
 <h3>📈 K-FinCheck</h3>
 
 <p>
-<img src="./assets/tech/java.svg" height="22" alt="Java">
-<img src="./assets/tech/python.svg" height="22" alt="Python">
-<img src="./assets/tech/javascript.svg" height="22" alt="JavaScript">
-<img src="./assets/tech/spring-boot.svg" height="22" alt="Spring Boot">
-<img src="./assets/tech/spring-security.svg" height="22" alt="Spring Security">
-<img src="./assets/tech/mybatis.svg" height="22" alt="MyBatis">
-<img src="./assets/tech/fastapi.svg" height="22" alt="FastAPI">
-<img src="./assets/tech/openai-api.svg" height="22" alt="OpenAI API">
-<img src="./assets/tech/nextjs.svg" height="22" alt="Next.js">
-<img src="./assets/tech/react.svg" height="22" alt="React">
-<img src="./assets/tech/mariadb.svg" height="22" alt="MariaDB">
-<img src="./assets/tech/kafka.svg" height="22" alt="Kafka">
-<img src="./assets/tech/junit-5.svg" height="22" alt="JUnit 5">
-<img src="./assets/tech/pytest.svg" height="22" alt="pytest">
-<img src="./assets/tech/docker.svg" height="22" alt="Docker">
+<img src="./assets/badges/java.svg" height="22" alt="Java">
+<img src="./assets/badges/python.svg" height="22" alt="Python">
+<img src="./assets/badges/javascript.svg" height="22" alt="JavaScript">
+<img src="./assets/badges/spring-boot.svg" height="22" alt="Spring Boot">
+<img src="./assets/badges/spring-security.svg" height="22" alt="Spring Security">
+<img src="./assets/badges/mybatis.svg" height="22" alt="MyBatis">
+<img src="./assets/badges/fastapi.svg" height="22" alt="FastAPI">
+<img src="./assets/badges/openai-api.svg" height="22" alt="OpenAI API">
+<img src="./assets/badges/nextjs.svg" height="22" alt="Next.js">
+<img src="./assets/badges/react.svg" height="22" alt="React">
+<img src="./assets/badges/mariadb.svg" height="22" alt="MariaDB">
+<img src="./assets/badges/kafka.svg" height="22" alt="Kafka">
+<img src="./assets/badges/junit-5.svg" height="22" alt="JUnit 5">
+<img src="./assets/badges/pytest.svg" height="22" alt="pytest">
+<img src="./assets/badges/docker.svg" height="22" alt="Docker">
 </p>
 
 <h3>🩻 X-ray Sinusitis CAD</h3>
 
 <p>
-<img src="./assets/tech/python.svg" height="22" alt="Python">
-<img src="./assets/tech/tensorflow.svg" height="22" alt="TensorFlow">
-<img src="./assets/tech/flask.svg" height="22" alt="Flask">
-<img src="./assets/tech/opencv.svg" height="22" alt="OpenCV">
-<img src="./assets/tech/scikit-learn.svg" height="22" alt="scikit-learn">
-<img src="./assets/tech/pandas.svg" height="22" alt="pandas">
-<img src="./assets/tech/numpy.svg" height="22" alt="NumPy">
-<img src="./assets/tech/jupyter.svg" height="22" alt="Jupyter">
-<img src="./assets/tech/html.svg" height="22" alt="HTML">
+<img src="./assets/badges/python.svg" height="22" alt="Python">
+<img src="./assets/badges/tensorflow.svg" height="22" alt="TensorFlow">
+<img src="./assets/badges/flask.svg" height="22" alt="Flask">
+<img src="./assets/badges/opencv.svg" height="22" alt="OpenCV">
+<img src="./assets/badges/scikit-learn.svg" height="22" alt="scikit-learn">
+<img src="./assets/badges/pandas.svg" height="22" alt="pandas">
+<img src="./assets/badges/numpy.svg" height="22" alt="NumPy">
+<img src="./assets/badges/jupyter.svg" height="22" alt="Jupyter">
+<img src="./assets/badges/html.svg" height="22" alt="HTML">
 </p>
 
 <h3>🧍 3D Human Synthesis</h3>
 
 <p>
-<img src="./assets/tech/python.svg" height="22" alt="Python">
-<img src="./assets/tech/pytorch.svg" height="22" alt="PyTorch">
-<img src="./assets/tech/deca.svg" height="22" alt="DECA">
-<img src="./assets/tech/pixie.svg" height="22" alt="PIXIE">
-<img src="./assets/tech/smpl-x.svg" height="22" alt="SMPL-X">
-<img src="./assets/tech/jupyter.svg" height="22" alt="Jupyter">
+<img src="./assets/badges/python.svg" height="22" alt="Python">
+<img src="./assets/badges/pytorch.svg" height="22" alt="PyTorch">
+<img src="./assets/badges/deca.svg" height="22" alt="DECA">
+<img src="./assets/badges/pixie.svg" height="22" alt="PIXIE">
+<img src="./assets/badges/smpl-x.svg" height="22" alt="SMPL-X">
+<img src="./assets/badges/jupyter.svg" height="22" alt="Jupyter">
 </p>
 
 <h3>⏰ Pill Care</h3>
 
 <p>
-<img src="./assets/tech/java.svg" height="22" alt="Java">
-<img src="./assets/tech/android.svg" height="22" alt="Android">
-<img src="./assets/tech/firebase.svg" height="22" alt="Firebase">
-<img src="./assets/tech/apache-poi.svg" height="22" alt="Apache POI">
-<img src="./assets/tech/gradle.svg" height="22" alt="Gradle">
+<img src="./assets/badges/java.svg" height="22" alt="Java">
+<img src="./assets/badges/android.svg" height="22" alt="Android">
+<img src="./assets/badges/firebase.svg" height="22" alt="Firebase">
+<img src="./assets/badges/apache-poi.svg" height="22" alt="Apache POI">
+<img src="./assets/badges/gradle.svg" height="22" alt="Gradle">
 </p>
 
 <h3>💧 Smart IV Monitoring</h3>
 
 <p>
-<img src="./assets/tech/cpp.svg" height="22" alt="C++">
-<img src="./assets/tech/esp32.svg" height="22" alt="ESP32">
-<img src="./assets/tech/arduino.svg" height="22" alt="Arduino">
-<img src="./assets/tech/firebase.svg" height="22" alt="Firebase">
-<img src="./assets/tech/java.svg" height="22" alt="Java">
-<img src="./assets/tech/android.svg" height="22" alt="Android">
-<img src="./assets/tech/csharp.svg" height="22" alt="C#">
-<img src="./assets/tech/wpf.svg" height="22" alt="WPF">
+<img src="./assets/badges/cpp.svg" height="22" alt="C++">
+<img src="./assets/badges/esp32.svg" height="22" alt="ESP32">
+<img src="./assets/badges/arduino.svg" height="22" alt="Arduino">
+<img src="./assets/badges/firebase.svg" height="22" alt="Firebase">
+<img src="./assets/badges/java.svg" height="22" alt="Java">
+<img src="./assets/badges/android.svg" height="22" alt="Android">
+<img src="./assets/badges/csharp.svg" height="22" alt="C#">
+<img src="./assets/badges/wpf.svg" height="22" alt="WPF">
 </p>
 
 <h3>🏥 MedQueue</h3>
 
 <p>
-<img src="./assets/tech/csharp.svg" height="22" alt="C#">
-<img src="./assets/tech/xamarinforms.svg" height="22" alt="Xamarin.Forms">
-<img src="./assets/tech/firebase.svg" height="22" alt="Firebase">
+<img src="./assets/badges/csharp.svg" height="22" alt="C#">
+<img src="./assets/badges/xamarinforms.svg" height="22" alt="Xamarin.Forms">
+<img src="./assets/badges/firebase.svg" height="22" alt="Firebase">
 </p>
 
 ## 학력 · 교육 · 자격
