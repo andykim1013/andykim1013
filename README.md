@@ -38,22 +38,54 @@
 ## 💻 기술 스택
 
 <table>
-<tr><th width="190" align="left">구분</th><th width="648" align="left">기술</th></tr>
-<tr><td><b>주로 쓰는 기술</b></td><td>
+<tr><th width="190" align="left">프로젝트</th><th width="648" align="left">대표 기술</th></tr>
+<tr><td><b>MediCode</b></td><td>
 <img src="./assets/badges/java.svg" height="22" alt="Java">
 <img src="./assets/badges/spring-boot.svg" height="22" alt="Spring Boot">
+<img src="./assets/badges/spring-batch.svg" height="22" alt="Spring Batch">
 <img src="./assets/badges/mybatis.svg" height="22" alt="MyBatis">
 <img src="./assets/badges/mariadb.svg" height="22" alt="MariaDB">
-<img src="./assets/badges/python.svg" height="22" alt="Python">
-<img src="./assets/badges/git.svg" height="22" alt="Git">
 </td></tr>
-<tr><td><b>프로젝트에서 쓴 기술</b></td><td>
-<img src="./assets/badges/pytorch.svg" height="22" alt="PyTorch">
+<tr><td><b>K-FinCheck</b></td><td>
+<img src="./assets/badges/java.svg" height="22" alt="Java">
+<img src="./assets/badges/spring-boot.svg" height="22" alt="Spring Boot">
 <img src="./assets/badges/fastapi.svg" height="22" alt="FastAPI">
 <img src="./assets/badges/openai-api.svg" height="22" alt="OpenAI API">
-<img src="./assets/badges/javascript.svg" height="22" alt="JavaScript">
 <img src="./assets/badges/react.svg" height="22" alt="React">
+</td></tr>
+<tr><td><b>PINKSIGNAL</b></td><td>
+<img src="./assets/badges/python.svg" height="22" alt="Python">
+<img src="./assets/badges/pytorch.svg" height="22" alt="PyTorch">
+<img src="./assets/badges/dinov2.svg" height="22" alt="DINOv2">
+<img src="./assets/badges/opencv.svg" height="22" alt="OpenCV">
+</td></tr>
+<tr><td><b>3D Human Synthesis</b></td><td>
+<img src="./assets/badges/python.svg" height="22" alt="Python">
+<img src="./assets/badges/pytorch.svg" height="22" alt="PyTorch">
+<img src="./assets/badges/deca.svg" height="22" alt="DECA">
+<img src="./assets/badges/smpl-x.svg" height="22" alt="SMPL-X">
+</td></tr>
+<tr><td><b>X-ray Sinusitis CAD</b></td><td>
+<img src="./assets/badges/python.svg" height="22" alt="Python">
+<img src="./assets/badges/tensorflow.svg" height="22" alt="TensorFlow">
+<img src="./assets/badges/flask.svg" height="22" alt="Flask">
+<img src="./assets/badges/opencv.svg" height="22" alt="OpenCV">
+</td></tr>
+<tr><td><b>Pill Care</b></td><td>
+<img src="./assets/badges/java.svg" height="22" alt="Java">
 <img src="./assets/badges/android.svg" height="22" alt="Android">
+<img src="./assets/badges/firebase.svg" height="22" alt="Firebase">
+<img src="./assets/badges/apache-poi.svg" height="22" alt="Apache POI">
+</td></tr>
+<tr><td><b>Smart IV Monitoring</b></td><td>
+<img src="./assets/badges/cpp.svg" height="22" alt="C++">
+<img src="./assets/badges/esp32.svg" height="22" alt="ESP32">
+<img src="./assets/badges/android.svg" height="22" alt="Android">
+<img src="./assets/badges/firebase.svg" height="22" alt="Firebase">
+</td></tr>
+<tr><td><b>MedQueue</b></td><td>
+<img src="./assets/badges/csharp.svg" height="22" alt="C#">
+<img src="./assets/badges/xamarinforms.svg" height="22" alt="Xamarin.Forms">
 <img src="./assets/badges/firebase.svg" height="22" alt="Firebase">
 </td></tr>
 </table>
